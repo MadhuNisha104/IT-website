@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Terms and Conditions - Vetri IT Systems</title>
+     <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+    <link rel="stylesheet" href="terms.css">
+
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <img src="logo.webp" alt="Vetri it website">
+        </div>
+        <nav>
+            <a href="about.html">About Us</a>
+            <a href="web.html">Web Development</a>
+             <a href="software.html">Software Development</a>
+             <a href="digital.html">Digital Marketing</a>
+<button class="enquiry-btn" onclick="openEnquiry()">
+    Enquiry
+</button>
+    </header>
+
+    <div class="terms-page">
+
+        <h1>Terms and Conditions</h1>
+        <p>
+            Welcome to Vetri IT Systems. By accessing and using our website,
+            you agree to comply with the following terms and conditions.
+        </p>
+
+        <h2>1. Use of Website</h2>
+
+        <p>
+            This website is intended to provide information about our services,
+            including Web Development, Software Development and Digital Marketing.
+        </p>
+
+        <h2>2. Services</h2>
+
+        <p>
+            All services provided by Vetri IT Systems are subject to the
+            requirements and agreements discussed with the client.
+        </p>
+
+        <h2>3. Website Content</h2>
+
+        <p>
+            The information and content available on this website are provided
+            for general informational purposes.
+        </p>
+
+        <h2>4. Changes to Terms</h2>
+
+        <p>
+            Vetri IT Systems reserves the right to update or modify these
+            terms and conditions whenever necessary.
+        </p>
+
+        <h2>5. Contact Us</h2>
+
+        <p>
+            If you have any questions regarding these terms and conditions,
+            please contact us through the enquiry section of our website.
+        </p>
+     <a href="index.html" class="back-btn">← Back to Home</a>
+
+
+    </div>
+     <!-- ================= FOOTER ================= -->
+
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Logo -->
+        <div class="footer-logo">
+
+            <img src="logo.webp" alt="Vetri IT Systems">
+
+            <h2>
+                Vetri<br>
+                IT Systems
+            </h2>
+
+        </div>
+
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+
+            <h3>Quick Links</h3>
+
+            <a href="about.html">About Us</a>
+            <a href="web.html">Web Development</a>
+            <a href="software.html">Software Development</a>
+            <a href="digital.html">Digital Marketing</a>
+
+        </div>
+
+
+        <!-- Contact -->
+        <div class="footer-column contact">
+
+            <h3>Contact Details</h3>
+
+            <p>
+                <i class="fa-solid fa-phone"></i>
+                8438558627, 8438558527
+            </p>
+
+            <p>
+                <i class="fa-solid fa-envelope"></i>
+                business@vetriit.com
+            </p>
+
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+                VTS & VIS, April's Complex,<br>
+                Shanti Complex, Surandai.
+            </p>
+
+        </div>
+
+
+        <!-- Policies & Terms -->
+        <div class="footer-column policies">
+
+            <h3>Policies & Terms</h3>
+
+            <a href="terms.html">Terms and Conditions</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="refund.html">Refund Policy</a>
+
+        </div>
+
+
+        <!-- Social Media -->
+        <div class="footer-column social">
+
+            <h3>Follow Us</h3>
+
+            <div class="social-icons">
+
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+    <!-- Enquiry Popup -->
+<div id="enquiryModal" class="modal">
+
+    <div class="enquiry-box">
+
+        <button class="close-btn" onclick="closeEnquiry()">×</button>
+
+        <h2>Quick <span>Enquiry</span></h2>
+
+        <div class="input-box">
+            <i class="fa-solid fa-user"></i>
+            <input type="text" placeholder="Enter Name">
+        </div>
+
+        <div class="input-box">
+            <i class="fa-solid fa-envelope"></i>
+            <input type="email" placeholder="Enter Email Address">
+        </div>
+
+        <div class="input-box">
+            <i class="fa-solid fa-phone"></i>
+            <input type="tel" placeholder="Enter Mobile Number">
+        </div>
+
+        <div class="input-box textarea-box">
+            <i class="fa-solid fa-comment"></i>
+            <textarea placeholder="Send a Message"></textarea>
+        </div>
+
+        <div class="input-box">
+            <i class="fa-solid fa-laptop-code"></i>
+
+            <select>
+                <option>Select a Service</option>
+                <option>Web Development</option>
+                <option>Software Development</option>
+                <option>Digital Marketing</option>
+            </select>
+        </div>
+
+        <button class="quote-btn">Get a Quote</button>
+
+    </div>
+
+</div>
+    <script>
+
+function openEnquiry() {
+    document.getElementById("enquiryModal").style.display = "flex";
+}
+
+function closeEnquiry() {
+    document.getElementById("enquiryModal").style.display = "none";
+}
+
+
+// Close when clicking outside the popup
+
+window.onclick = function(event) {
+
+    const modal = document.getElementById("enquiryModal");
+
+    if (event.target === modal) {
+        modal.style.display = "none";
+    }
+
+}
+
+</script>
+
+</body>
+
+</html>

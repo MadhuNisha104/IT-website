@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Refund Policy - Vetri IT Systems</title>
+
+    <link rel="stylesheet" href="terms.css">
+     <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+     <header class="navbar">
+        <div class="logo">
+            <img src="logo.webp" alt="Vetri it website">
+        </div>
+        <nav>
+            <a href="about.html">About Us</a>
+            <a href="web.html">Web Development</a>
+             <a href="software.html">Software Development</a>
+             <a href="digital.html">Digital Marketing</a>
+<button class="enquiry-btn" onclick="openEnquiry()">
+    Enquiry
+</button>
+    </header>
+
+    <div class="terms-page">
+
+        <h1>Refund Policy</h1>
+
+        <p>
+            At Vetri IT Systems, we aim to provide quality services to
+            our clients. Please review the following refund policy before
+            purchasing or starting any service.
+        </p>
+
+        <h2>1. Service Payments</h2>
+
+        <p>
+            Payments made for services are subject to the terms and
+            conditions agreed upon between Vetri IT Systems and the client.
+        </p>
+
+        <h2>2. Refund Requests</h2>
+
+        <p>
+            Refund requests will be reviewed based on the nature of the
+            service, work completed and the agreement made with the client.
+        </p>
+
+        <h2>3. Completed Services</h2>
+
+        <p>
+            Refunds may not be available for services that have already
+            been completed or delivered according to the agreed requirements.
+        </p>
+
+        <h2>4. Cancellation</h2>
+
+        <p>
+            If a client wishes to cancel a service, they should contact
+            Vetri IT Systems as soon as possible. Cancellation and refund
+            eligibility will depend on the applicable service agreement.
+        </p>
+
+        <h2>5. Processing of Refunds</h2>
+
+        <p>
+            If a refund is approved, the applicable refund amount and
+            processing time will be communicated to the client.
+        </p>
+
+        <h2>6. Contact Us</h2>
+
+        <p>
+            For questions regarding refunds or cancellations, please
+            contact us through the enquiry section of our website.
+        </p>
+             <a href="index.html" class="back-btn">← Back to Home</a>
+
+
+    </div>
+     <!-- ================= FOOTER ================= -->
+
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Logo -->
+        <div class="footer-logo">
+
+            <img src="logo.webp" alt="Vetri IT Systems">
+
+            <h2>
+                Vetri<br>
+                IT Systems
+            </h2>
+
+        </div>
+
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+
+            <h3>Quick Links</h3>
+
+            <a href="about.html">About Us</a>
+            <a href="web.html">Web Development</a>
+            <a href="software.html">Software Development</a>
+            <a href="digital.html">Digital Marketing</a>
+
+        </div>
+
+
+        <!-- Contact -->
+        <div class="footer-column contact">
+
+            <h3>Contact Details</h3>
+
+            <p>
+                <i class="fa-solid fa-phone"></i>
+                8438558627, 8438558527
+            </p>
+
+            <p>
+                <i class="fa-solid fa-envelope"></i>
+                business@vetriit.com
+            </p>
+
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+                VTS & VIS, April's Complex,<br>
+                Shanti Complex, Surandai.
+            </p>
+
+        </div>
+
+
+        <!-- Policies & Terms -->
+        <div class="footer-column policies">
+
+            <h3>Policies & Terms</h3>
+
+            <a href="terms.html">Terms and Conditions</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="refund.html">Refund Policy</a>
+
+        </div>
+
+
+        <!-- Social Media -->
+        <div class="footer-column social">
+
+            <h3>Follow Us</h3>
+
+            <div class="social-icons">
+
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+     <!-- Enquiry Popup -->
+<div id="enquiryModal" class="modal">
+
+    <div class="enquiry-box">
+
+        <button class="close-btn" onclick="closeEnquiry()">×</button>
+
+        <h2>Quick <span>Enquiry</span></h2>
+
+        <div class="input-box">
+            <i class="fa-solid fa-user"></i>
+            <input type="text" placeholder="Enter Name">
+        </div>
+
+        <div class="input-box">
+            <i class="fa-solid fa-envelope"></i>
+            <input type="email" placeholder="Enter Email Address">
+        </div>
+
+        <div class="input-box">
+            <i class="fa-solid fa-phone"></i>
+            <input type="tel" placeholder="Enter Mobile Number">
+        </div>
+
+        <div class="input-box textarea-box">
+            <i class="fa-solid fa-comment"></i>
+            <textarea placeholder="Send a Message"></textarea>
+        </div>
+
+        <div class="input-box">
+            <i class="fa-solid fa-laptop-code"></i>
+
+            <select>
+                <option>Select a Service</option>
+                <option>Web Development</option>
+                <option>Software Development</option>
+                <option>Digital Marketing</option>
+            </select>
+        </div>
+
+        <button class="quote-btn">Get a Quote</button>
+
+    </div>
+
+</div>
+    <script>
+
+function openEnquiry() {
+    document.getElementById("enquiryModal").style.display = "flex";
+}
+
+function closeEnquiry() {
+    document.getElementById("enquiryModal").style.display = "none";
+}
+
+
+// Close when clicking outside the popup
+
+window.onclick = function(event) {
+
+    const modal = document.getElementById("enquiryModal");
+
+    if (event.target === modal) {
+        modal.style.display = "none";
+    }
+
+}
+
+</script>
+
+
+</body>
+
+</html>

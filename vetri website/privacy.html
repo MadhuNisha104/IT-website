@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Privacy Policy - Vetri IT Systems</title>
+
+    <link rel="stylesheet" href="terms.css">
+     <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+     <header class="navbar">
+        <div class="logo">
+            <img src="logo.webp" alt="Vetri it website">
+        </div>
+        <nav>
+            <a href="about.html">About Us</a>
+            <a href="web.html">Web Development</a>
+             <a href="software.html">Software Development</a>
+             <a href="digital.html">Digital Marketing</a>
+<button class="enquiry-btn" onclick="openEnquiry()">
+    Enquiry
+</button>
+    </header>
+
+    <div class="terms-page">
+
+        <h1>Privacy Policy</h1>
+
+        <p>
+            At Vetri IT Systems, we respect your privacy and are committed
+            to protecting the information you provide while using our website.
+        </p>
+
+        <h2>1. Information We Collect</h2>
+
+        <p>
+            We may collect information such as your name, email address,
+            phone number and other details that you provide through our
+            enquiry forms.
+        </p>
+
+        <h2>2. Use of Information</h2>
+
+        <p>
+            The information provided by you may be used to respond to
+            enquiries, provide services and communicate with you regarding
+            our services.
+        </p>
+
+        <h2>3. Information Security</h2>
+
+        <p>
+            We take reasonable steps to protect the information submitted
+            through our website from unauthorized access or misuse.
+        </p>
+
+        <h2>4. Third-Party Services</h2>
+
+        <p>
+            Our website may use third-party services or tools to improve
+            website functionality and user experience.
+        </p>
+
+        <h2>5. Changes to Privacy Policy</h2>
+
+        <p>
+            Vetri IT Systems may update this Privacy Policy whenever
+            necessary. Any changes will be reflected on this page.
+        </p>
+
+        <h2>6. Contact Us</h2>
+
+        <p>
+            If you have any questions about this Privacy Policy, please
+            contact us through the enquiry section of our website.
+        </p>
+             <a href="index.html" class="back-btn">← Back to Home</a>
+
+
+    </div>
+     <!-- ================= FOOTER ================= -->
+
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Logo -->
+        <div class="footer-logo">
+
+            <img src="logo.webp" alt="Vetri IT Systems">
+
+            <h2>
+                Vetri<br>
+                IT Systems
+            </h2>
+
+        </div>
+
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+
+            <h3>Quick Links</h3>
+
+            <a href="about.html">About Us</a>
+            <a href="web.html">Web Development</a>
+            <a href="software.html">Software Development</a>
+            <a href="digital.html">Digital Marketing</a>
+
+        </div>
+
+
+        <!-- Contact -->
+        <div class="footer-column contact">
+
+            <h3>Contact Details</h3>
+
+            <p>
+                <i class="fa-solid fa-phone"></i>
+                8438558627, 8438558527
+            </p>
+
+            <p>
+                <i class="fa-solid fa-envelope"></i>
+                business@vetriit.com
+            </p>
+
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+                VTS & VIS, April's Complex,<br>
+                Shanti Complex, Surandai.
+            </p>
+
+        </div>
+
+
+        <!-- Policies & Terms -->
+        <div class="footer-column policies">
+
+            <h3>Policies & Terms</h3>
+
+            <a href="terms.html">Terms and Conditions</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="refund.html">Refund Policy</a>
+
+        </div>
+
+
+        <!-- Social Media -->
+        <div class="footer-column social">
+
+            <h3>Follow Us</h3>
+
+            <div class="social-icons">
+
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+ <!-- Enquiry Popup -->
+<div id="enquiryModal" class="modal">
+
+    <div class="enquiry-box">
+
+        <button class="close-btn" onclick="closeEnquiry()">×</button>
+
+        <h2>Quick <span>Enquiry</span></h2>
+
+        <div class="input-box">
+            <i class="fa-solid fa-user"></i>
+            <input type="text" placeholder="Enter Name">
+        </div>
+
+        <div class="input-box">
+            <i class="fa-solid fa-envelope"></i>
+            <input type="email" placeholder="Enter Email Address">
+        </div>
+
+        <div class="input-box">
+            <i class="fa-solid fa-phone"></i>
+            <input type="tel" placeholder="Enter Mobile Number">
+        </div>
+
+        <div class="input-box textarea-box">
+            <i class="fa-solid fa-comment"></i>
+            <textarea placeholder="Send a Message"></textarea>
+        </div>
+
+        <div class="input-box">
+            <i class="fa-solid fa-laptop-code"></i>
+
+            <select>
+                <option>Select a Service</option>
+                <option>Web Development</option>
+                <option>Software Development</option>
+                <option>Digital Marketing</option>
+            </select>
+        </div>
+
+        <button class="quote-btn">Get a Quote</button>
+
+    </div>
+
+</div>
+    <script>
+
+function openEnquiry() {
+    document.getElementById("enquiryModal").style.display = "flex";
+}
+
+function closeEnquiry() {
+    document.getElementById("enquiryModal").style.display = "none";
+}
+
+
+// Close when clicking outside the popup
+
+window.onclick = function(event) {
+
+    const modal = document.getElementById("enquiryModal");
+
+    if (event.target === modal) {
+        modal.style.display = "none";
+    }
+
+}
+
+</script>
+
+</body>
+
+</html>
